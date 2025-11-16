@@ -1,0 +1,158 @@
+/* RESET BASIC STYLE */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #f2f4f7;
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+/* MAIN WRAPPER */
+.App {
+  background: white;
+  width: 450px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.App h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* ------------------------------ */
+/* TODO FORM */
+/* ------------------------------ */
+
+.todo-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.todo-input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.todo-input:focus {
+  border-color: #4a90e2;
+  outline: none;
+}
+
+.todo-button {
+  padding: 10px 16px;
+  background: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.todo-button:hover {
+  background: #3076c8;
+}
+
+/* Update Button (Edit Mode) */
+.todo-button.update {
+  background: #e68400;
+}
+
+.todo-button.update:hover {
+  background: #c36f00;
+}
+
+/* ------------------------------ */
+/* TODO LIST */
+/* ------------------------------ */
+
+.todo-list {
+  margin-top: 10px;
+}
+
+.todo-empty {
+  padding: 20px;
+  text-align: center;
+  color: #777;
+}
+
+/* ------------------------------ */
+/* TODO ITEM */
+/* ------------------------------ */
+
+.todo-item {
+  background: #fafafa;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  border-radius: 8px;
+  border: 1px solid #e3e3e3;
+  transition: 0.2s;
+  gap: 12px;
+}
+
+.todo-item:hover {
+  background: #f0f4ff;
+}
+
+/* checkbox */
+.todo-checkbox {
+  width: 18px;
+  height: 18px;
+}
+
+.todo-title {
+  flex: 1;
+  font-size: 15px;
+  color: #333;
+}
+
+/* Completed Style */
+.todo-item.completed .todo-title {
+  text-decoration: line-through;
+  color: #999;
+}
+
+/* Edit and Delete Buttons */
+.edit-btn,
+.delete-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  padding: 6px 8px;
+  border-radius: 5px;
+  transition: 0.2s;
+}
+
+.edit-btn {
+  color: #4a90e2;
+}
+
+.edit-btn:hover {
+  background: #e7f0ff;
+}
+
+.delete-btn {
+  color: #d9534f;
+  font-size: 22px;
+}
+
+.delete-btn:hover {
+  background: #ffe5e5;
+}
